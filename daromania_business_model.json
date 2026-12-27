@@ -1,10 +1,10 @@
 {
-    "nume_proiect": "DaRomania.online - Servicii Implementare AI",
+    "nume_proiect": "DaRomania.online - Servicii de Implementare AI",
     "oferta_initiala_3_luni_usd": 99.0,
     "pret_recurent_lunar_usd": 99.0,
-    "sedinte_incluse_initial": 3,
+    "sedinte_lunare_incluse": 2,
+    "durata_sedinta": "1-2 ore (structura stricta: 60 min review realizari + 60 min planificare urmatoarea perioada)",
     "serviciu_premium_manager_lunar_usd": 999.0,
-    "sedinte_premium_lunare": "8-10 sedinte clare (ex: Marti si Vineri, 1.5h)",
-    "strategie": "Pilot plătit de 99$ (3 luni + 3 ședințe) -> Case Study -> Recurență 99$/lună sau Upsell Premium 999$/lună",
+    "strategie": "Pilot plătit de 99$ (3 luni + ședințe bilunare structurate) -> Case Study -> Recurență 99$/lună sau Upsell Premium 999$/lună",
     "cheltuit_pana_acum_eur": 402.0
 }
