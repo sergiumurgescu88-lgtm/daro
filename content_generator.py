@@ -22,7 +22,7 @@ def generate_email_content(lead):
     nume = lead.get('Nume_Companie', 'business-ul dvs.')
     contact = lead.get('Contact', 'Echipa')
     
-    fallback_msg = f"Salut {contact},\n\nPropunem pentru {nume} un abonament de start la 99$/lună, care include automatizarea: {proces} (economisind ~{ore} ore/lună) și 2 ședințe structurate pe lună cu fondatorul, Sergiu (1h review + 1h planificare). Ulterior, poți face upgrade la pachetul Premium de 499$/lună pentru 10 ședințe extra.\n\nVă interesează o discuție de 15 minute?\n\nEchipa DaRomania"
+    fallback_msg = f"Salut {contact},\n\nTe invit să explorezi cele 71+ proiecte AI live pe daromania.online. Poți alege oricare dintre ele (ex: automatizare {proces}), iar noi îl vom adapta complet pentru {nume}, economisind estimativ {ore} ore/lună.\n\nOferta include 2 ședințe structurate pe lună cu fondatorul, Sergiu (1h review + 1h planificare), într-un pachet de start de 99$/lună.\n\nVă interesează o discuție de 15 minute?\n\nEchipa DaRomania"
     
     if not api_key or 'your_' in api_key:
         logger.warning("GROQ_API_KEY lipseste. Fallback activat.")
@@ -35,7 +35,7 @@ def generate_email_content(lead):
     
     try:
         client = Groq(api_key=api_key)
-        prompt = f"Scrie un email scurt și profesional către {contact} de la {nume}. Oferă un abonament de start la 99$/lună pentru a automatiza: {proces} (economisind ~{ore} ore/lună), incluzând 2 ședințe structurate pe lună cu fondatorul, Sergiu (1h review realizări + 1h planificare). Menționează că, după ce văd eficiența, pot face upgrade la pachetul Premium de 499$/lună pentru 10 ședințe extra. Ton: partenerial, focusat pe outcome."
+        prompt = f"Scrie un email scurt și profesional către {contact} de la {nume}. Invită-l să vadă cele 71+ proiecte live pe daromania.online și spune-i că poate alege oricare (ex: pentru a automatiza: {proces}, economisind ~{ore} ore/lună), iar noi îl vom adapta complet. Menționează oferta de 99$/lună care include 2 ședințe structurate lunar cu fondatorul, Sergiu (1h review + 1h planificare). Ton: partenerial, focusat pe outcome."
         res = client.chat.completions.create(
             messages=[{"role": "user", "content": prompt}], 
             model=target_model, 
