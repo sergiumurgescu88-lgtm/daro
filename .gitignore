@@ -1,0 +1,11 @@
+# Mediu virtual Python
+venv/
+__pycache__/
+*.pyc
+
+# Fișiere de configurare cu secrete (NU se push-uiesc niciodată)
+.env
+*.log
+
+# Fișiere temporare generate dinamic
+active_groq_model.txt

@@ -1,0 +1,20 @@
+[
+    {
+        "Nume_Companie": "NeoSelf.ro (Test Pilot)",
+        "Contact": "Sergiu Manager",
+        "Email": "sergiu.murgescu88@gmail.com",
+        "Telefon": "0742110610",
+        "Proces_De_Automatizat": "Programari si follow-up clienti",
+        "Stadiu_Pilot": "Propus",
+        "Valoare_Economisita_Lunar_Ore": "30"
+    },
+    {
+        "Nume_Companie": "NeoTerm.ro (Izolatii Naturale)",
+        "Contact": "Sergiu Manager",
+        "Email": "contact@neoterm.ro",
+        "Telefon": "0742110610",
+        "Proces_De_Automatizat": "Generare oferte si procesare comenzi",
+        "Stadiu_Pilot": "Propus",
+        "Valoare_Economisita_Lunar_Ore": "45"
+    }
+]
