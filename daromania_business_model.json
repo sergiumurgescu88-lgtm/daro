@@ -1,11 +1,12 @@
 {
-    "nume_proiect": "DaRomania.online - Servicii de Implementare AI",
-    "abonament_baza_lunar_usd": 99.0,
-    "sedinte_baza_lunare": 2,
-    "durata_sedinta_baza": "1-2 ore (60 min review + 60 min planificare)",
-    "serviciu_premium_manager_lunar_usd": 499.0,
+    "nume_proiect": "DaRomania.online - Ecosistem AI & Afaceri la Cheie",
+    "oferta_3_luni_usd": 297.0,
+    "proiect_preconstruit_inclus": true,
+    "abonament_recurent_lunar_usd": 99.0,
+    "sedinte_lunare_incluse": 2,
+    "agenda_sedinta": "60 min REVIEW (ce s-a realizat) + 60 min PLANIFICARE (ce urmează)",
+    "serviciu_premium_lunar_usd": 499.0,
     "sedinte_premium_lunare": 10,
-    "ore_premium_lunare": "8-10 ore",
-    "strategie": "Abonament $99/luna (2 sedinte) -> Demonstrație eficiență -> Upsell la Premium $499/luna (10 sedinte extra)",
+    "strategie": "Clientul vede proiectele funcționale -> Alege 1 (sau vine cu ideea) -> Noi îl adaptăm GRATUIT la abonamentul de 3 luni -> Monitorizare prin ședințe structurate.",
     "cheltuit_pana_acum_eur": 402.0
 }
