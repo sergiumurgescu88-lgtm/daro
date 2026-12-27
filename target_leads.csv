@@ -1,3 +1,3 @@
-Nume_Companie,Contact,Email,Telefon,Proces_De_Automatizat,Stadiu_Pilot,Valoare_Economisita_Lunar_Ore
-NeoSelf.ro (Test Pilot),Sergiu Manager,sergiu.murgescu88@gmail.com,0742110610,Programari si follow-up clienti,Propus,30
-NeoTerm.ro (Izolatii Naturale),Sergiu Manager,contact@neoterm.ro,0742110610,Generare oferte si procesare comenzi,Propus,45
+Nume_Companie,Contact,Email,Telefon,Proces_De_Automatizat,Ore_Economisite,Status_Urmarire,Note_Discutie
+NeoSelf.ro,Sergiu Manager,sergiu.murgescu88@gmail.com,0742110610,Programari si follow-up,30,De contactat manual,Trimite mesaj WhatsApp azi
+NeoTerm.ro,Sergiu Manager,contact@neoterm.ro,0742110610,Generare oferte,45,De contactat manual,Discutie programata saptamana viitoare
